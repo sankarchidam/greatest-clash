@@ -1,0 +1,94 @@
+{
+  "_help": [
+    "The rules shown on the host screen, and read by Jessica if she is switched on. Edit any time, with no restart.",
+    "This is only the explanation. It does not change the scoring or timers, which live in questions.json and game.py.",
+    "Round names must match the names in questions.json.",
+    "The wheel slices are added automatically from wheel.json, so they are always up to date."
+  ],
+  "show": [
+    "There are seven rounds, played by mixed teams from different families. The team with the most points at the end wins the crown.",
+    "{host} is the judge, and the judge’s decision is final.",
+    "Each team uses one phone. Scan your team's QR code on the TV to join.",
+    "Two rounds use buzzers: Emoji Movies and World News Rewind. 60-Second Madness is played one team at a time. In the other four rounds, every team plays at the same time.",
+    "On typed questions, the first answer a team sends is locked in and cannot be changed.",
+    "Scores can go below zero in the buzzer rounds.",
+    "The rounds, in order, are: Emoji Movies, Think Like the Crowd, The Impossible Estimate, 60-Second Madness, Most Likely To, World News Rewind, The Final Gamble.",
+    "Each team also has three power cards on its phone, and {host} may award spins of the bonus wheel between questions.",
+    "{host} can pause the clock, skip a question, or correct a score if something goes wrong.",
+    "If teams tie for the lead at the end, they are joint champions."
+  ],
+  "cards": [
+    "Every team has three power cards: Double Points, Triple Points and Sabotage. They are buttons on the team phone, not paper cards.",
+    "Each card can be played only once in the whole show, unless the team wins it back with Extra Card on the bonus wheel.",
+    "Play a card while the TV says Get ready, just before a question opens. It works for that one question only, and the TV shows everyone who played it.",
+    "Double Points doubles whatever your team wins on that question. Triple Points triples it. Both work in rounds one to six.",
+    "A team cannot play Double Points and Triple Points on the same question.",
+    "Losses are never multiplied. If a team plays Double or Triple and wins nothing, the card is still used up.",
+    "Sabotage freezes one rival team's buzzer for that whole question, including the steal. It works only in the two buzzer rounds: Emoji Movies and World News Rewind.",
+    "Only one Sabotage can be played per question, and a team cannot freeze itself.",
+    "No power card can be used in the last round, The Final Gamble.",
+    "Power cards do not work on the bonus wheel. A jackpot of 500 is always exactly 500.",
+    "If {host} skips a question, cards played on it go back to their teams. {host} can also return a card played by mistake before the question opens."
+  ],
+  "wheel": [
+    "{host} decides which team gets a spin, and when. Spins happen between questions.",
+    "The team presses SPIN on its phone, and the wheel turns on the TV. Every slice has the same chance.",
+    "Points are added or taken away automatically. The wheel pays what it says: power cards do not change it.",
+    "Dares are done by the whole team together. {host} judges, and the team earns the points only if {host} says they did it. There is no penalty for not doing a dare."
+  ],
+  "rounds": {
+    "Emoji Movies": [
+      "This is a buzzer round with ten movies: family favorites that everyone knows. Anyone can answer.",
+      "Each movie has three emoji clues. The first clue is worth 300 points. Every 10 seconds another clue appears, and the prize drops to 200, then 100.",
+      "The first team to buzz has 12 seconds to say the name of the movie aloud. The clues and the prize freeze while they answer.",
+      "A correct answer wins the prize showing on the TV.",
+      "A wrong answer loses 50 points, and the other teams get 15 seconds to buzz in and steal. They may get another clue.",
+      "A team that answers wrong cannot buzz again on that movie."
+    ],
+    "Think Like the Crowd": [
+      "All teams play at once. There are five questions, with 30 seconds each.",
+      "Agree on one popular answer and type it on your team phone.",
+      "Match an answer on the hidden board to score between 100 and 300 points. The most popular answer is worth 300.",
+      "Two teams can give the same answer and both score.",
+      "There is no penalty for a miss. {host} decides what counts as a match."
+    ],
+    "The Impossible Estimate": [
+      "All teams play at once. There are five questions, with 25 to 30 seconds each.",
+      "Type your best guess as a number on your team phone.",
+      "The closest guess earns 300 points, second closest 200, and third closest 100.",
+      "Going over is fine. Only the distance from the real answer matters.",
+      "Teams that are equally close share the same points."
+    ],
+    "60-Second Madness": [
+      "There are four challenges: Don't Laugh, Reverse Charades, Sock Hop and Penguin Waddle. Each turn lasts 60 seconds, except Reverse Charades, where each team gets 3 minutes.",
+      "The spotlight picks one random player from each team. Teams play one at a time, each with their own clock, and a different team goes first in each challenge.",
+      "Nobody is picked twice until all their teammates have had a turn.",
+      "The best result earns 300 points, second 200, and third 100. Ties share the same points.",
+      "Challenge one, Don't Laugh: the spotlight player keeps a straight face while the other teams try to make them laugh, without touching. They are out the moment they smile or laugh. The score is how many seconds they last, up to 60.",
+      "Challenge two, Reverse Charades: the whole team acts out funny scenes and the spotlight player guesses them. The actors cannot talk or make sounds. Each correct guess counts as one, the main idea is enough, and passing is allowed.",
+      "Challenge three, Sock Hop: standing up, put a sock on one foot and take it off again, as many times as possible. The sock must cover the heel. On and fully off counts as one. It does not count if the player sits, leans or holds on to something.",
+      "Challenge four, Penguin Waddle: hold a pillow between your knees and waddle between two marks. Going from one mark to the other is one lap. No hands on the pillow. If it drops, go back to the last mark and start again from there.",
+      "{host} judges and counts the results, and the live count shows on the TV. Play safely: no running, no jumping and no grabbing."
+    ],
+    "Most Likely To": [
+      "All teams play at once. There are six questions, with 30 seconds each.",
+      "The TV asks who in the room is most likely to do something. Agree as a team, then vote for one player on your team phone. You can vote for anyone who is playing, even someone on your own team.",
+      "The player with the most votes wins the title, and every team that voted for them earns 200 points.",
+      "If two players tie for the most votes, both groups of teams score. If no two teams agree, nobody scores.",
+      "There is no penalty for a miss. It is all in good fun, so keep it kind."
+    ],
+    "World News Rewind": [
+      "This is a buzzer round with ten questions about politics, sports and major events from 2025 and 2026. Anyone can answer.",
+      "The first team to buzz has 12 seconds to say its answer aloud.",
+      "A correct answer earns 200 points. A wrong answer loses 100, and the other teams get 15 seconds to buzz in and steal.",
+      "A team that answers wrong cannot buzz again on that question."
+    ],
+    "The Final Gamble": [
+      "This is one last question, and every team plays.",
+      "You see only the category first. Secretly bet any whole number of points, from zero up to your current score, within 25 seconds.",
+      "Then the question appears, and you have 40 seconds to type your answer.",
+      "A correct answer wins the points you bet. A wrong answer, or no answer, loses them.",
+      "Teams with zero or fewer points can still answer, but cannot bet."
+    ]
+  }
+}

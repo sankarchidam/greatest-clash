@@ -1,0 +1,16 @@
+{
+  "title": "The Cabin Clash",
+  "tagline": "Random teams. One crown. Unlimited bragging rights.",
+  "host": "the host",
+  "place": "",
+  "adult_age": 18,
+  "colors": {"accent": "#F1D185", "background": "#0B0F1C"},
+  "teams": [
+    {"name": "Avalanche", "emoji": "❄️", "color": "#64A8FF"},
+    {"name": "Wildfire", "emoji": "🔥", "color": "#FF7A5C"},
+    {"name": "Wolfpack", "emoji": "🐺", "color": "#B99AFF"},
+    {"name": "Golden Eagles", "emoji": "🦅", "color": "#F3C65F"},
+    {"name": "Thunder", "emoji": "⚡", "color": "#4FD1A5"},
+    {"name": "Red Pandas", "emoji": "🐼", "color": "#FF8FC7"}
+  ]
+}

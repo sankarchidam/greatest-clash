@@ -1,0 +1,7 @@
+# Players, photos and saved shows are private. Never commit them.
+data/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.s

@@ -1,0 +1,25 @@
+{
+  "_help": [
+    "The slices on the bonus wheel. Edit any time: changes apply to the next spin. Use 4 to 12 slices with short labels.",
+    "type points: adds the points (a negative number takes them away).",
+    "type steal: takes up to that many points from the highest-scoring other team.",
+    "type gift: the team chooses another team and gives it up to that many of its own points.",
+    "type card: the team gets back a power card it has already used. If there is none to give back, it wins the points instead.",
+    "type dare: the team earns the points only if you click They did it. detail explains the dare on the TV.",
+    "type again: another spin. Every slice has the same chance, so repeat one to make it more likely."
+  ],
+  "slices": [
+    {"label": "+100", "type": "points", "points": 100},
+    {"label": "Bollywood Freeze", "type": "dare", "points": 150, "detail": "The whole team dances for 20 seconds. Whenever {host} claps, everyone must freeze like a statue!"},
+    {"label": "Gift 100", "type": "gift", "points": 100},
+    {"label": "Human Band", "type": "dare", "points": 150, "detail": "Everyone is an instrument! Perform Happy Birthday together using only your mouths and hands."},
+    {"label": "JACKPOT 500", "type": "points", "points": 500},
+    {"label": "Sell It!", "type": "dare", "points": 150, "detail": "{host} picks any object in the room. The whole team performs a 20-second TV ad for it."},
+    {"label": "Steal 100", "type": "steal", "points": 100},
+    {"label": "Slow-Mo Replay", "type": "dare", "points": 150, "detail": "Act out the winning moment of a sports final together, in super slow motion, celebration included!"},
+    {"label": "Extra Card", "type": "card", "points": 100},
+    {"label": "Runway Walk", "type": "dare", "points": 150, "detail": "The whole team struts down the runway like supermodels. Finish with one group pose!"},
+    {"label": "Lose 50", "type": "points", "points": -50},
+    {"label": "Spin again", "type": "again", "points": 0}
+  ]
+}
