@@ -9,6 +9,7 @@ jobs:
       matrix:
         os: [ubuntu-24.04, windows-latest]
         python: ["3.9", "3.13"]
+    timeout-minutes: 5
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v5

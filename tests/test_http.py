@@ -74,7 +74,7 @@ class CohostTest(Base):
 class SignupTest(Base):
     key=''
     def setUp(self):
-        d=tempfile.TemporaryDirectory();self.addCleanup(d.cleanup);self.data=Path(d.name);self.options=('--data',d.name);super().setUp()
+        d=tempfile.TemporaryDirectory();self.addCleanup(d.cleanup);self.data=Path(d.name);self.options=('--no-ai','--data',d.name);super().setUp()  # on Windows an empty stdin looks like a keyboard, so never prompt
     def test_signup_without_a_cohost(self):
         jpg=b'\xff\xd8\xff'+b'0'*400_000;photo='data:image/jpeg;base64,'+base64.b64encode(jpg).decode()
         def code(*a,**k):
