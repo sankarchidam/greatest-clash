@@ -46,7 +46,22 @@ In this order of importance:
 2. As few relatives as possible share a team.
 3. Average ages are as close as possible.
 
-Every click gives a new random mix within those rules. The number of teams is automatic (2 to 4), or choose up to 6.
+Every click of **🎲 Random teams** gives a new mix within those rules.
+
+### How many teams
+
+Teams are added automatically as people sign up:
+
+| Players | Teams |
+|---|---|
+| Up to 8 | 2 |
+| 9 to 12 | 3 |
+| 13 or more | 4 |
+
+- **Choose the number yourself** with the **Teams** menu in the lobby, from 2 to 6. Each team needs at least 2 players.
+- **Names, emojis and colors** come from the `teams` list in `theme.json`, in order from the top. To change a name for one show, use **Rename** on the host screen before round one, once everyone has signed up.
+- **Until the show begins**, everyone is dealt again after each sign-up. The TV keeps the teams secret until the reveal.
+- **If you move someone by hand**, the dealing stops and new people join the smallest team. Click **🎲 Random teams** to start it again.
 
 ## Rounds
 
