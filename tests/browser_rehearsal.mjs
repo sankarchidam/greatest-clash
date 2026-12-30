@@ -2,7 +2,7 @@
 // Runs eight independent parts at once: sign-up on phones, the reveal at real speed, Jessica's voice and portrait, the bonus wheel, round 1, round 2, rounds 3-4, and rounds 5-7 plus the finale.
 import {spawn} from 'node:child_process';import {mkdtempSync,writeFileSync,mkdirSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';import {join,dirname} from 'node:path';import {fileURLToPath} from 'node:url';
-const root=join(dirname(fileURLToPath(import.meta.url)),'..'),out=process.argv[2]||join(tmpdir(),'cabin-clash-shots');mkdirSync(out,{recursive:true});
+const root=join(dirname(fileURLToPath(import.meta.url)),'..'),out=process.argv[2]||join(tmpdir(),'greatest-clash-shots');mkdirSync(out,{recursive:true});
 const part=process.argv[3],PARTS=['draw','early','middle','late','signup','voice','wheel','crowd'];
 if(!part){
  const codes=await Promise.all(PARTS.map(p=>new Promise(ok=>spawn(process.execPath,[fileURLToPath(import.meta.url),out,p],{stdio:'inherit'}).on('exit',ok))));

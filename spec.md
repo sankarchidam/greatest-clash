@@ -1,6 +1,8 @@
-# The Cabin Clash: Build Specification
+# The Greatest Clash: Build Specification
 
 A build spec for a local, multi-device party game show with a host console, a TV display, one phone per team and an optional AI voice co-host. It is written so that another engineer or coding agent can rebuild or extend the app.
+
+**License.** This project, including this file, is free for noncommercial use only. See `LICENSE.md`.
 
 **How to use this file.** It defines behavior. Exact content lives in this repository and is listed under "Exact content" at the end: the starter theme, stylesheet, prompts, sound generator and QR encoder. "Must" marks a requirement.
 
@@ -51,6 +53,7 @@ make_sounds.py       Generates the sounds
 Start.command        Mac launcher
 tests/               Unit, HTTP and browser tests
 docs/THEMES.md       Theme format for authors
+LICENSE.md           PolyForm Noncommercial 1.0.0
 ```
 
 ---

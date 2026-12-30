@@ -1,4 +1,4 @@
-# The Cabin Clash
+# The Greatest Clash
 
 A family game show you run from one computer, with a TV as the stage and phones as buzzers. Seven rounds, power cards, a bonus wheel, and teams that mix the families.
 
@@ -97,6 +97,10 @@ She can explain the rules, comment on the game and press some show buttons when 
 - Allow incoming connections for Python if the computer asks.
 - If the address on the TV is wrong, restart with `--lan-ip` and the computer's Wi-Fi address.
 - Every phone action also has a button on the host screen.
+
+## License
+
+Free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). You may use, change and share it for family nights, hobby projects, schools and charities. You may not sell it or use it commercially. Keep the license and its copyright notice with any copy.
 
 ## For developers
 
